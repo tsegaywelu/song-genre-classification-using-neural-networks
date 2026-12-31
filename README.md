@@ -4,7 +4,7 @@ This Data Mining project uses neural networks to predict music genres from song 
 
 ## Results
 
-| Evaluation | Sample-wise F1 |
+| Evaluation | Sample-wise F1 
 | --- | ---: |
 | **Official Kaggle score** | **0.75225** |
 | Exploratory five-fold cross-validation | 0.7376 |
